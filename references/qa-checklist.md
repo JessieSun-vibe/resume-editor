@@ -31,3 +31,13 @@ Inspect every page of the latest export.
 - Report what changed and what was visually checked.
 - Do not cite or deliver scratch renders as the final artifact.
 
+## Filename
+
+- Include the candidate's name; avoid meta-words like "resume", "final", "v3", or a date stamp in the delivered filename.
+- Default to matching the resume's internal title (the positioning statement on the resume), not the target JD's job title, so the filename and the document content tell the same story.
+- When the internal title and the JD's stated title diverge (e.g. candidate's title implies a more senior scope than the JD posts), surface the tradeoff rather than silently picking one:
+  - Matching the internal title signals consistency but may read as over-qualified for the posted level.
+  - Matching the JD's title reduces friction with the reviewer's expectation but may undersell the candidate's actual scope.
+  - A neutral, de-scoped term (role family without seniority, e.g. "产品" instead of "产品经理/负责人", or "市场" instead of "市场经理/总监") is a valid middle option when the user prefers not to commit to either framing. This logic applies to any field, not only product roles.
+- Let the user decide when the two titles genuinely conflict; do not resolve this silently.
+- Keep a separate, descriptive internal/working filename (e.g. with JD or iteration context) distinct from the filename actually delivered to the employer.
