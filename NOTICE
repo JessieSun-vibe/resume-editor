@@ -1,0 +1,7 @@
+resume-editor is an independent implementation based on observed resume-editing
+workflows and user feedback. It does not copy templates, scripts, schemas, or
+instruction text from yanliudesign's resume-skill.
+
+The project acknowledges yanliudesign's MIT-licensed resume-skill as general
+inspiration in the surrounding resume-skill ecosystem:
+https://github.com/yanliudesign/resume-builder-skill

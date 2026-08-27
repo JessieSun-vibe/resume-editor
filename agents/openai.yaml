@@ -1,0 +1,5 @@
+interface:
+  display_name: "Resume Editor"
+  short_description: "逐项修改、排版并验证现有简历，保留已确认事实与版式边界"
+  default_prompt: "Use $resume-editor to revise this resume while preserving confirmed facts and layout decisions."
+
