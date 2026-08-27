@@ -9,10 +9,10 @@
 
 ## Information hierarchy
 
-- A role overview should establish scope, product or business context, and responsibility without repeating every bullet.
+- A role overview should establish scope, domain or business context, and responsibility without repeating every bullet.
 - Each bullet should have one recognizable theme in a short bold lead-in when the design supports it.
-- Prioritize verified business impact, user impact, product scope, decision mechanism, and delivery evidence.
-- Retain relevant technical terms when they signal real product capability; avoid keyword piles.
+- Prioritize verified business impact, stakeholder impact, role scope, decision mechanism, and delivery evidence.
+- Retain relevant technical or domain terms when they signal real professional capability; avoid keyword piles.
 
 ## Reducing density
 
@@ -32,4 +32,3 @@ Do not shorten solely to hit an arbitrary page count if readability or evidence 
 - Strengthen the wording of genuine matches; do not add absent experience.
 - Prefer the employer bullets most relevant to the target role.
 - Keep a user's broader career narrative intact when tailoring one application.
-
